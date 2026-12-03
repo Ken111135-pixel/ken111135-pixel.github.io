@@ -116,6 +116,58 @@ input#nick:focus-visible{outline:2px solid var(--brass);outline-offset:1px}
 </style>
 
 <style>
+
+.ad{margin:18px 0 6px;min-height:50px;text-align:center;overflow:hidden}
+.ad small{display:block;font-size:10px;color:var(--mute);letter-spacing:.2em;margin-bottom:2px}
+.rkrow{margin-top:10px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.rkb{font-family:var(--display);letter-spacing:.14em;font-size:15px;border:1.5px solid;padding:1px 9px;border-radius:4px}
+.rkj{font-size:14px}.stk{font-size:12px;color:#ff9b6a;border:1px solid #ff9b6a;border-radius:10px;padding:0 8px}
+.rkbar{flex-basis:100%;height:6px;background:var(--line);border-radius:3px;overflow:hidden}
+.rkbar i{display:block;height:100%;border-radius:3px;transition:width .8s}
+.rkn{flex-basis:100%;font-size:12px;color:var(--mute)}
+.hero.g1,.hero.g2,.hero.g3{padding:18px 14px;border-radius:10px;margin-top:10px}
+.hero.g1{border:2px solid #f2c75c;background:linear-gradient(135deg,rgba(242,199,92,.2),rgba(0,0,0,0) 60%);box-shadow:0 0 18px rgba(242,199,92,.4)}
+.hero.g2{border:2px solid #cfd6de;box-shadow:0 0 12px rgba(207,214,222,.3)}
+.hero.g3{border:2px solid #cd8a4b;box-shadow:0 0 10px rgba(205,138,75,.3)}
+.champ{margin-top:12px;padding:12px 14px;border-radius:10px;text-align:center;position:relative;background:linear-gradient(120deg,#3a2a0c,#1a1410 45%,#3a2a0c);border:2px solid transparent;background-clip:padding-box;box-shadow:0 0 0 2px #f2c75c,0 0 22px rgba(242,199,92,.5)}
+.champ::before{content:"";position:absolute;inset:0;border-radius:8px;background:linear-gradient(100deg,transparent 30%,rgba(255,236,160,.35) 50%,transparent 70%);background-size:250% 100%;animation:shine 3.2s linear infinite;pointer-events:none}
+@keyframes shine{from{background-position:200% 0}to{background-position:-100% 0}}
+.champ .cl{font-family:var(--display);letter-spacing:.24em;color:#f2c75c;font-size:13px}
+.champ .cn{font-size:26px;font-weight:700;color:#ffe9a8;text-shadow:0 0 12px rgba(242,199,92,.7);overflow-wrap:anywhere;margin:2px 0}
+.champ .cm{font-size:12px;color:#e9dcc0}
+.champ .cs{margin-top:6px;font-size:12px;display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.champ .s2{color:#cfd6de}.champ .s3{color:#cd8a4b}
+.champ .cg{margin-top:6px;font-size:12px;color:#f2c75c}
+ol.rank li.g1{background:linear-gradient(90deg,rgba(242,199,92,.22),transparent);box-shadow:inset 3px 0 #f2c75c}
+ol.rank li.g2{background:linear-gradient(90deg,rgba(207,214,222,.16),transparent);box-shadow:inset 3px 0 #cfd6de}
+ol.rank li.g3{background:linear-gradient(90deg,rgba(205,138,75,.16),transparent);box-shadow:inset 3px 0 #cd8a4b}
+ol.rank li.g1 .nm{color:#ffe08a;text-shadow:0 0 8px rgba(242,199,92,.6)}
+ol.rank li.g2 .nm{color:#e6ebf0}ol.rank li.g3 .nm{color:#e6a971}
+ol.rank li.g1 .pos,ol.rank li.g1 .pt{color:#f2c75c}
+ol.rank li .av{display:flex;align-items:center;justify-content:center;font-size:14px;line-height:1;border-radius:50%}
+.c.n.g1{color:#ffe08a;text-shadow:0 0 8px rgba(242,199,92,.8);background:rgba(242,199,92,.15)}
+.c.n.g2{color:#e6ebf0;background:rgba(207,214,222,.12)}.c.n.g3{color:#e6a971;background:rgba(205,138,75,.12)}
+.vs{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:radial-gradient(circle at 50% 50%,#2b2014,#0d0a07);padding:20px;text-align:center;cursor:pointer}
+.vs .va,.vs .vb{font-size:28px;font-weight:700;max-width:90%;overflow-wrap:anywhere}
+.vs .va{animation:inL .5s both}.vs .vb{animation:inR .5s .35s both}
+.vs .vr,.vs .vr2{font-size:12px;font-weight:400;color:var(--mute);letter-spacing:.1em}
+.vs .vx{font-family:var(--display);font-size:64px;color:#f2c75c;animation:pop .5s .2s both}
+.vs .vt{font-family:var(--display);letter-spacing:.2em;font-size:38px;color:#f2c75c;animation:pop .6s .5s both}
+.vs .vs2{font-size:14px;color:#e9dcc0;animation:fade .6s .9s both}
+.vs.v0 .vt{font-size:0}
+.vs.v1{background:radial-gradient(circle,#4a1a10,#0d0705 70%);animation:vsshake .5s 2}
+.vs.v1 .vt{color:#ffd966;text-shadow:0 0 22px #ff8a2a,0 0 6px #fff1b0;font-size:44px}
+.vs.v1 .vb{color:#ffe08a;text-shadow:0 0 14px rgba(242,199,92,.9)}
+.vs.v2 .vt,.vs.v2 .vb{color:#e6ebf0;text-shadow:0 0 14px rgba(207,214,222,.7)}
+.vs.v3 .vt,.vs.v3 .vb{color:#e6a971;text-shadow:0 0 14px rgba(205,138,75,.7)}
+.vs.v4 .vt{color:#ff7a5a;text-shadow:0 0 14px rgba(255,90,60,.6)}
+@keyframes inL{from{transform:translateX(-120%);opacity:0}to{transform:none;opacity:1}}
+@keyframes inR{from{transform:translateX(120%);opacity:0}to{transform:none;opacity:1}}
+@keyframes pop{from{transform:scale(2.4);opacity:0}to{transform:none;opacity:1}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes vsshake{0%,100%{transform:none}25%{transform:translate(-5px,3px)}75%{transform:translate(5px,-3px)}}
+@media (prefers-reduced-motion:reduce){.champ::before{animation:none}.vs,.vs *{animation-duration:.01s!important;animation-delay:0s!important}}
+
 [hidden]{display:none!important}
 html{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 </style>
@@ -137,10 +189,12 @@ html{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset
   </section>
 
   <section id="v-home" hidden>
-    <div class="hero">
+    <div class="champ" id="champ" hidden></div>
+    <div class="hero" id="hero">
       <div class="lbl">YOUR RATING</div>
       <div class="rate" id="h-rate">1000</div>
       <div class="meta" id="h-meta">未対戦(初期レート)</div>
+      <div class="rkrow" id="h-rank"></div>
     </div>
     <div class="actions">
       <button class="btn primary" id="b-ranked">レート戦</button>
@@ -167,6 +221,7 @@ html{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset
       <li>勝敗でレートが増減(イロレーティング)。引き分けは小さく動きます。</li>
       <li>レート戦は、同時に探している人とリアルタイムで対戦します。見つからなければ、過去の記録(ゴースト)かCPUが相手です。</li>
     </ul>
+    <div class="ad" id="ad-home"><small>広告</small><script src="https://adm.shinobi.jp/s/e768e091f27f9fb1b88d012dae8eda63"></script></div>
   </section>
 
   <section id="v-match" hidden>
@@ -189,7 +244,9 @@ html{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset
       <div class="sc" id="r-score"></div>
       <div class="rt" id="r-rate"></div>
       <div class="acts"><button class="btn primary" id="b-again">もう一度</button><button class="btn small" id="b-home">ホームへ</button></div>
+      <div class="ad" id="ad-res"><small>広告</small><script src="https://adm.shinobi.jp/s/e768e091f27f9fb1b88d012dae8eda63"></script></div>
     </div>
+    <div class="vs" id="vs" hidden></div>
     <div class="leave" id="leave"><button class="btn small" id="b-leave">やめる</button><span class="note" id="leave-note" style="margin:0;align-self:center"></span></div>
   </section>
 </div>
@@ -274,6 +331,77 @@ var SFX={
   big:function(){[523,659,784,1047,1319].forEach(function(f,i){tone(f,0,i*.09,.7,'sawtooth',.13)});noise(0,1.9,.18,800,300);tone(1568,0,.5,1,'triangle',.18)}
 };
 
+/* ---------- ads (忍者AdMax) : バナーはHTML側の #ad-home / #ad-res に直書き ---------- */
+var ADMAX_ID='e768e091f27f9fb1b88d012dae8eda63'; /* Oche スマホバナー SP 320x50 */
+/* ---------- ranks ---------- */
+var RANKS=[
+  {n:'ROOKIE',j:'ルーキー',min:0,c:'#9b8f7c'},
+  {n:'BRONZE',j:'ブロンズ',min:950,c:'#c98445'},
+  {n:'SILVER',j:'シルバー',min:1050,c:'#c9d0d8'},
+  {n:'GOLD',j:'ゴールド',min:1150,c:'#f2c75c'},
+  {n:'PLATINUM',j:'プラチナ',min:1250,c:'#6fe0cf'},
+  {n:'DIAMOND',j:'ダイヤ',min:1350,c:'#8fd0ff'},
+  {n:'MASTER',j:'マスター',min:1500,c:'#d28bff'},
+  {n:'LEGEND',j:'レジェンド',min:1700,c:'#ff6a55'}
+];
+function rankOf(r){var k=0;for(var i=0;i<RANKS.length;i++)if(r>=RANKS[i].min)k=i;return Object.assign({i:k},RANKS[k])}
+function topIdx(id){if(!id||!S.board)return -1;var k=S.board.findIndex(function(p){return p.id===id});return k>=0&&k<3?k:-1}
+var MEDAL=['#f2c75c','#cfd6de','#cd8a4b'],TITLE=['CHAMPION','SILVER','BRONZE'];
+function renderRankInfo(){
+  var el=$('#h-rank');if(!el)return;
+  var r=myRating(),rk=rankOf(r),nx=RANKS[rk.i+1];
+  el.textContent='';
+  var b=document.createElement('span');b.className='rkb';b.textContent=rk.n;b.style.color=rk.c;b.style.borderColor=rk.c;
+  var j=document.createElement('span');j.className='rkj';j.textContent=rk.j;
+  el.append(b,j);
+  if(S.streak>=2){var st=document.createElement('span');st.className='stk';st.textContent=S.streak+'連勝中';el.appendChild(st)}
+  var bar=document.createElement('div');bar.className='rkbar';var f=document.createElement('i');
+  var pct=nx?Math.max(0,Math.min(100,(r-rk.min)/(nx.min-rk.min)*100)):100;
+  f.style.width=pct+'%';f.style.background=rk.c;bar.appendChild(f);el.appendChild(bar);
+  var t=document.createElement('div');t.className='rkn';
+  t.textContent=nx?('次の '+nx.j+' まで あと '+(nx.min-r)):'最高ランクです';el.appendChild(t);
+}
+function renderChamp(){
+  var el=$('#champ');if(!el)return;
+  if(!S.board||!S.board.length){el.hidden=true;return}
+  var c=S.board[0],me=c.id===S.uid;
+  el.hidden=false;el.textContent='';
+  var l=document.createElement('div');l.className='cl';l.textContent='♛ CURRENT CHAMPION';
+  var n=document.createElement('div');n.className='cn';n.textContent=c.name||'プレイヤー';
+  var m=document.createElement('div');m.className='cm';
+  m.textContent='RATING '+(c.rating||1000)+' ・ '+rankOf(c.rating||1000).j+(me?' ・ あなたが1位です!':'');
+  el.append(l,n,m);
+  var o=document.createElement('div');o.className='cs';
+  [1,2].forEach(function(i){var p=S.board[i];if(!p)return;var s=document.createElement('span');s.className='s'+(i+1);s.textContent=(i+1)+'位 '+(p.name||'プレイヤー')+' '+(p.rating||1000);o.appendChild(s)});
+  if(o.childNodes.length)el.appendChild(o);
+  if(!me){var g=document.createElement('div');g.className='cg';var gap=(c.rating||1000)-myRating();g.textContent=gap>0?('1位まで あと '+gap+' pt'):'あと少しで1位です';el.appendChild(g)}
+}
+SFX.vs=function(){tone(110,70,0,.9,'sawtooth',.2);noise(0,.5,.2,300,1800);tone(220,0,.35,.4,'square',.12)};
+SFX.champ=function(){tone(90,55,0,1.4,'sawtooth',.28);noise(0,1.2,.25,200,2400);[392,494,587,784].forEach(function(f,i){tone(f,0,.5+i*.14,.6,'sawtooth',.13)});tone(1568,0,1.2,.9,'triangle',.16)};
+/* 対戦前の演出。特別な相手(1〜3位・格上)なら長め、通常は短め。タップで飛ばせます */
+function vsIntro(cb){
+  var el=$('#vs');
+  if(!G||G.kind==='practice'||!el){cb();return}
+  var oi=topIdx(G.oppId),mi=topIdx(S.uid),v;
+  var rk=rankOf(G.oppRating||1000);
+  if(oi===0)v={cls:'v1',t:'CHAMPION',s:'現在1位の強敵が現れた!',ms:3000,snd:'champ'};
+  else if(oi===1)v={cls:'v2',t:'SILVER ELITE',s:'2位の実力者',ms:2400,snd:'vs'};
+  else if(oi===2)v={cls:'v3',t:'BRONZE ELITE',s:'3位の実力者',ms:2400,snd:'vs'};
+  else if(mi===0)v={cls:'v1',t:'DEFENDER',s:'1位の座を守り抜け!',ms:2600,snd:'vs'};
+  else if((G.oppRating||1000)>=myRating()+100)v={cls:'v4',t:'STRONG RIVAL',s:'格上の相手 ・ '+rk.j,ms:2200,snd:'vs'};
+  else v={cls:'v0',t:'VS',s:rk.j+' ・ レート '+(G.oppRating||1000),ms:1300,snd:null};
+  el.className='vs '+v.cls;el.textContent='';
+  function mk(c,t){var d=document.createElement('div');d.className=c;d.textContent=t;return d}
+  var a=mk('va','あなた'),b=mk('vb',G.oppName||'相手');
+  el.append(mk('vt',v.t),a,mk('vx','VS'),b,mk('vs2',v.s));
+  var r1=mk('vr',rankOf(myRating()).n+' '+myRating()),r2=mk('vr2',rk.n+' '+(G.oppRating||1000));
+  a.appendChild(r1);b.appendChild(r2);
+  el.hidden=false;G.busy=true;if(v.snd)SFX[v.snd]();else SFX.tick();
+  var g=G,done=false;
+  function end(){if(done)return;done=true;el.hidden=true;if(G===g){g.busy=false;cb()}}
+  el.onclick=end;setTimeout(end,v.ms);
+}
+
 /* ---------- views ---------- */
 function show(v){
   ['gate','home','match','game'].forEach(function(n){$('#v-'+n).hidden=(n!==v)});
@@ -288,6 +416,8 @@ function renderHome(){
   var meta=d?((d.w||0)+'勝 '+(d.l||0)+'敗 '+(d.d||0)+'分'):'未対戦(初期レート)';
   if(idx>=0) meta+=' ・ '+(idx+1)+'位';
   $('#h-meta').textContent=meta;
+  $('#hero').className='hero'+(idx>=0&&idx<3?' g'+(idx+1):'');
+  renderRankInfo();
   $('#h-note').textContent=RT.on()?'レート戦は、同時に探している人と対戦します(最長12秒)。いなければ、過去の記録かCPUが相手です。結果はランキングに載ります。':'ランキングは未設定です。レートはこの端末だけに保存されます。';
 }
 function renderRank(){
@@ -298,13 +428,13 @@ function renderRank(){
   if(!S.board.length){em.hidden=false;em.textContent='まだ誰も載っていません。最初のレート戦で名前が載ります。';return}
   em.hidden=true;
   S.board.forEach(function(p,i){
-    var li=document.createElement('li'); if(p.id===S.uid)li.className='me';
+    var li=document.createElement('li'); if(p.id===S.uid)li.className='me'; if(i<3)li.classList.add('g'+(i+1));
     var pos=document.createElement('div');pos.className='pos';pos.textContent=String(i+1);
-    var av=document.createElement('div');av.className='av';
+    var av=document.createElement('div');av.className='av';if(i<3){av.textContent='♛';av.style.color='#1a1410';av.style.background=MEDAL[i]}
     var nm=document.createElement('div');nm.className='nm';
     nm.textContent=p.name||'プレイヤー';
     if(p.id===S.uid){var e=document.createElement('em');e.textContent='あなた';nm.appendChild(e)}
-    var sm=document.createElement('small');sm.textContent=(p.w||0)+'勝 '+(p.l||0)+'敗 '+(p.d||0)+'分 ・ 最高'+(p.best||0)+'点';nm.appendChild(sm);
+    var sm=document.createElement('small');sm.textContent=rankOf(p.rating||1000).j+' ・ '+(p.w||0)+'勝 '+(p.l||0)+'敗 '+(p.d||0)+'分 ・ 最高'+(p.best||0)+'点';nm.appendChild(sm);
     var pt=document.createElement('div');pt.className='pt';pt.textContent=String(p.rating||1000);
     li.append(pos,av,nm,pt);ol.appendChild(li);
   });
@@ -317,7 +447,7 @@ async function loadBoard(){
     arr.sort(function(a,b){return b.rating-a.rating});
     S.board=arr;S.boardState='ok';
   }catch(e){S.boardState='err'}
-  renderRank();renderHome();
+  renderRank();renderHome();renderChamp();
 }
 
 /* ---------- canvas: world is mm, board centre (0,0), thrower's hand below the board ---------- */
@@ -738,7 +868,7 @@ function newGame(kind,extra){
   $('#result').hidden=true;$('#b-forfeit').hidden=true;$('#leave').hidden=false;$('#b-leave').textContent='やめる';setNote('');
   buildScore();renderScore();setPips();
   show('game');
-  advance();
+  vsIntro(function(){advance()});
 }
 function buildScore(){
   var sb=$('#sb');sb.textContent='';
@@ -756,6 +886,8 @@ function buildScore(){
 function renderScore(){
   if(!G)return;
   $('#n-me').textContent='あなた';$('#n-op').textContent=G.oppName;
+  var tm=topIdx(S.uid),to=topIdx(G.oppId);
+  $('#n-me').className='c n'+(tm>=0?' g'+(tm+1):'');$('#n-op').className='c n'+(to>=0?' g'+(to+1):'');
   var cr=Math.floor((G.mine.length+G.shownOpp)/2);
   for(var i=0;i<5;i++){
     $('#m'+(i+1)).textContent=G.mine[i]?G.mine[i].t:'';
@@ -841,6 +973,21 @@ async function finish(opts){
   $('#r-score').textContent=mt+' - '+ot;
   $('#r-rate').textContent=K?('レート '+before+' → '+after+'('+(delta>=0?'+':'')+delta+')'):'練習試合(レート変動なし)';
   $('#b-again').textContent=G.kind==='practice'?'もう一度練習':'もう一度ランクマッチ';
+  if(K){
+    if(res==='win')S.streak=(S.streak||0)+1;else if(res==='lose')S.streak=0;
+    try{localStorage.setItem('oche_streak',String(S.streak||0))}catch(e){}
+    var rb=rankOf(before),ra=rankOf(after),ex='';
+    if(res==='win'&&S.streak>=2)ex+=' ・ '+S.streak+'連勝!';
+    var top=S.board&&S.board.filter(function(p){return p.id!==S.uid})[0];
+    if(top&&after>top.rating&&before<=top.rating){
+      ex+=' ・ 1位に浮上!';
+      setTimeout(function(){if(G&&G.over){SFX.champ();confetti(120);banner(['NEW CHAMPION'],{size:54,y:-10,dur:3200,band:true,col:'#ffe08a',sub:'あなたが1位です'})}},1800);
+    }else if(ra.i>rb.i){
+      ex+=' ・ ランクアップ '+ra.j+'!';
+      setTimeout(function(){if(G&&G.over){SFX.big();confetti(60);banner(['RANK UP!'],{size:60,y:-10,dur:2600,band:true,col:ra.c,sub:ra.n})}},1800);
+    }else if(ra.i<rb.i)ex+=' ・ ランクダウン '+ra.j;
+    $('#r-rate').textContent+=ex;
+  }
   $('#b-forfeit').hidden=true;
   if(G.kind==='live'&&G.first==='me'&&G.ref&&!opts.loss){G.ref.delete().catch(function(){})}
   if(G.unsub){try{G.unsub()}catch(e){}G.unsub=null}
@@ -1004,6 +1151,7 @@ setInterval(function(){
   try{S.uid=localStorage.getItem('oche_uid')}catch(e){}
   if(!S.uid){S.uid='p_'+Math.random().toString(36).slice(2,12)+Date.now().toString(36);try{localStorage.setItem('oche_uid',S.uid)}catch(e){}}
   try{S.name=localStorage.getItem('oche_name')||''}catch(e){}
+  try{S.streak=parseInt(localStorage.getItem('oche_streak')||'0',10)||0}catch(e){}
   try{var m=localStorage.getItem('oche_me');if(m)S.meDoc=JSON.parse(m)}catch(e){}
   var nk=$('#nick');nk.value=S.name;
   nk.addEventListener('input',function(){S.name=nk.value.trim();try{localStorage.setItem('oche_name',S.name)}catch(e){}});
