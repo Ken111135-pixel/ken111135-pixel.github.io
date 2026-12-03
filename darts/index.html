@@ -202,7 +202,7 @@ var sleep=function(ms){return new Promise(function(r){setTimeout(r,ms)})};
 var ORDER=[20,1,18,4,13,6,10,15,2,17,3,19,7,16,8,11,14,9,12,5];
 var BRASS='#d6ab4e',STEEL='#7fa6c9';
 /* ランキング用のデータベースURL(Firebase Realtime Database)。空のままだと、レートはこの端末だけに保存されます。 */
-var DB_URL='';
+var DB_URL='https://ranking-540df-default-rtdb.firebaseio.com/darts';
 var RT={
   on:function(){return !!DB_URL},
   url:function(p,q){return DB_URL.replace(/\/+$/,'')+'/'+p+'.json'+(q?'?'+q:'')},
